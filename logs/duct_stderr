@@ -1,0 +1,125 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-18 13:15:12,884 [    INFO] Validating 22 files
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-18 13:15:24,243 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:15:24,351 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-18 13:15:25,103 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-18 13:15:25,782 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:15:25,851 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:15:25,875 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-18 13:15:26,261 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+2026-12-18 13:15:26,766 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/spec/namespace.py:630: UserWarning: Schema conflict(s) detected in namespace 'ndx-franklab-novela': 
+ ndx-franklab-novela defines CameraDevice.model as an attribute (dtype: text) while the core schema defines it as a link to DeviceModel. 
+This may cause compatibility issues. Please update the extension version if possible or install an older version of the core schema that is compatible.
+  self._check_namespace_conflicts(extension_ns_name=ns_name,
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/hdmf/build/objectmapper.py:1630: UserWarning: Device.model was detected as a string, but NWB 2.9 specifies Device.model as a link to a DeviceModel. Remapping "unknown2" to a new DeviceModel.
+  override = self.__get_override_carg(argname, builder, manager)
+2026-12-18 13:16:01,107 [    INFO] [1/22] sub-Jaq/sub-Jaq_ses-jaq-04_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,110 [    INFO] [2/22] sub-Jaq/sub-Jaq_ses-jaq-01_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,110 [    INFO] [3/22] sub-Jaq/sub-Jaq_ses-jaq-02_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,110 [    INFO] [4/22] sub-Jaq/sub-Jaq_ses-jaq-03_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,110 [    INFO] [5/22] sub-Lotus/sub-Lotus_ses-Lotus-02_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,110 [    INFO] [6/22] sub-Lotus/sub-Lotus_ses-Lotus-05_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,110 [    INFO] [7/22] sub-Lotus/sub-Lotus_ses-Lotus-04_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,110 [    INFO] [8/22] sub-Lotus/sub-Lotus_ses-Lotus-06_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,110 [    INFO] [9/22] sub-Lotus/sub-Lotus_ses-Lotus-01_behavior+ecephys.nwb: failed
+2026-12-18 13:16:01,466 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.18-13.15.11Z-3851.log
+Error: A process in the process pool was terminated abruptly while the future was running or pending.
+dandi validate did not complete; no results are recorded.
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
